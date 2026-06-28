@@ -20,7 +20,7 @@ function App() {
       {/* ===== Cover ===== */}
       <Slide>
         <Cover
-          title="Building Modern Web Apps with Vite & React"
+          title="Building Modern Web Apps"
           subtitle="从零搭建一个高性能、类型安全的前端工程体系"
           speaker="Speaker Name"
           date="2026.06"
