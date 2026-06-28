@@ -1,8 +1,56 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-bg: #faf8f5;
+  --color-surface: #ffffff;
+  --color-text: #1d1d1f;
+  --color-text-secondary: #636366;
+  --color-accent: #007aff;
+  --color-accent-glow: rgba(0, 122, 255, 0.1);
+  --color-border: rgba(0, 0, 0, 0.08);
+}
+
+html {
+  color-scheme: light;
+}
+
 html,
 body,
 #root {
   height: 100%;
   margin: 0;
+  background: #faf8f5;
+  color: #1d1d1f;
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.reveal-viewport {
+  background: #faf8f5;
+}
+
+.reveal .slides section {
+  text-align: left;
+}
+
+.reveal .progress {
+  color: #007aff;
+  height: 2px;
+}
+
+.reveal .controls {
+  color: rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.reveal:hover .controls {
+  opacity: 1;
+}
+
+.reveal .controls button:hover {
+  color: #007aff;
 }
