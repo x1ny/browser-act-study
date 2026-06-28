@@ -8,6 +8,7 @@ import StealthDetail from './slides/04-stealth-detail/StealthDetail'
 import BrowserModes from './slides/05-browser-modes/BrowserModes'
 import CliOverview from './slides/06-cli-overview/CliOverview'
 import WaitStable from './slides/07-wait-stable/WaitStable'
+import GetMarkdown from './slides/08-get-markdown/GetMarkdown'
 
 function App() {
   return (
@@ -52,6 +53,9 @@ function App() {
       </Slide>
       <Slide>
         <WaitStable />
+      </Slide>
+      <Slide>
+        <GetMarkdown />
       </Slide>
     </Deck>
   )
