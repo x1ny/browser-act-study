@@ -11,6 +11,7 @@ import WaitStable from './slides/07-wait-stable/WaitStable'
 import GetMarkdown from './slides/08-get-markdown/GetMarkdown'
 import State from './slides/09-state/State'
 import Captcha from './slides/10-captcha/Captcha'
+import Skill from './slides/11-skill/Skill'
 
 function App() {
   return (
@@ -64,6 +65,9 @@ function App() {
       </Slide>
       <Slide>
         <Captcha />
+      </Slide>
+      <Slide>
+        <Skill />
       </Slide>
     </Deck>
   )
