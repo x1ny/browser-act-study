@@ -4,11 +4,7 @@ import 'reveal.js/theme/white.css'
 import Cover from './slides/01-cover/Cover'
 import Architecture from './slides/02-architecture/Architecture'
 import CoreTech from './slides/03-core-tech/CoreTech'
-import Divider from './shared/Divider'
-import HandsOn from './slides/04-hands-on/HandsOn'
-import ProjectStructure from './slides/05-project-structure/ProjectStructure'
-import Ecosystem from './slides/06-ecosystem/Ecosystem'
-import Ending from './slides/07-ending/Ending'
+import StealthDetail from './slides/04-stealth-detail/StealthDetail'
 
 function App() {
   return (
@@ -21,7 +17,6 @@ function App() {
         hash: true,
       }}
     >
-      {/* ===== Cover ===== */}
       <Slide>
         <Cover
           title="Building Modern Web Apps"
@@ -31,7 +26,6 @@ function App() {
         />
       </Slide>
 
-      {/* ===== Architecture ===== */}
       <Slide>
         <Architecture
           title="browser-act 技术架构"
@@ -39,39 +33,12 @@ function App() {
         />
       </Slide>
 
-      {/* ===== Content ===== */}
       <Slide>
         <CoreTech />
       </Slide>
 
-      {/* ===== Divider ===== */}
       <Slide>
-        <Divider section="02" title="Hands-On" />
-      </Slide>
-
-      {/* ===== Content ===== */}
-      <Slide>
-        <HandsOn />
-      </Slide>
-
-      {/* ===== Content ===== */}
-      <Slide>
-        <ProjectStructure />
-      </Slide>
-
-      {/* ===== Divider ===== */}
-      <Slide>
-        <Divider section="03" title="Ecosystem" />
-      </Slide>
-
-      {/* ===== Content ===== */}
-      <Slide>
-        <Ecosystem />
-      </Slide>
-
-      {/* ===== Ending ===== */}
-      <Slide>
-        <Ending contact="github.com/example" />
+        <StealthDetail />
       </Slide>
     </Deck>
   )
