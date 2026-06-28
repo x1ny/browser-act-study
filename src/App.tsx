@@ -12,6 +12,7 @@ import GetMarkdown from './slides/08-get-markdown/GetMarkdown'
 import State from './slides/09-state/State'
 import Captcha from './slides/10-captcha/Captcha'
 import Skill from './slides/11-skill/Skill'
+import SkillForge from './slides/12-skill-forge/SkillForge'
 
 function App() {
   return (
@@ -68,6 +69,9 @@ function App() {
       </Slide>
       <Slide>
         <Skill />
+      </Slide>
+      <Slide>
+        <SkillForge />
       </Slide>
     </Deck>
   )
