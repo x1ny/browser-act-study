@@ -9,6 +9,7 @@ import BrowserModes from './slides/05-browser-modes/BrowserModes'
 import CliOverview from './slides/06-cli-overview/CliOverview'
 import WaitStable from './slides/07-wait-stable/WaitStable'
 import GetMarkdown from './slides/08-get-markdown/GetMarkdown'
+import State from './slides/09-state/State'
 
 function App() {
   return (
@@ -56,6 +57,9 @@ function App() {
       </Slide>
       <Slide>
         <GetMarkdown />
+      </Slide>
+      <Slide>
+        <State />
       </Slide>
     </Deck>
   )
