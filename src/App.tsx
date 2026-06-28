@@ -3,7 +3,7 @@ import 'reveal.js/reveal.css'
 import 'reveal.js/theme/white.css'
 import Cover from './slides/01-cover/Cover'
 import Architecture from './slides/02-architecture/Architecture'
-import ViteAdvantages from './slides/03-vite-advantages/ViteAdvantages'
+import CoreTech from './slides/03-core-tech/CoreTech'
 import Divider from './shared/Divider'
 import HandsOn from './slides/04-hands-on/HandsOn'
 import ProjectStructure from './slides/05-project-structure/ProjectStructure'
@@ -41,7 +41,7 @@ function App() {
 
       {/* ===== Content ===== */}
       <Slide>
-        <ViteAdvantages />
+        <CoreTech />
       </Slide>
 
       {/* ===== Divider ===== */}
