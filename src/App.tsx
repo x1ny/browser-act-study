@@ -5,6 +5,7 @@ import Cover from './slides/01-cover/Cover'
 import Architecture from './slides/02-architecture/Architecture'
 import CoreTech from './slides/03-core-tech/CoreTech'
 import StealthDetail from './slides/04-stealth-detail/StealthDetail'
+import BrowserModes from './slides/05-browser-modes/BrowserModes'
 
 function App() {
   return (
@@ -39,6 +40,10 @@ function App() {
 
       <Slide>
         <StealthDetail />
+      </Slide>
+
+      <Slide>
+        <BrowserModes />
       </Slide>
     </Deck>
   )
